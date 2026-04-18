@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "total_customers": 15000,
+    "churn_rate": 0.1237,
+    "avg_order_value": 45.62,
+    "high_value_customers": 3000,
+    "model_auc": 0.9848,
+    "cv_auc_mean": 0.9887
+  },
+  "insights": [
+    {
+      "title": "Overall churn rate",
+      "value": "12.4%",
+      "detail": "Out of 15,000 customers, 1,855 are at risk of leaving. That is 12.4% of the entire customer base.",
+      "action": "Start a retention programme targeting customers who have not bought in the last 60 days before they hit the 90-day mark.",
+      "type": "warning"
+    },
+    {
+      "title": "Cart abandonment difference",
+      "value": "39.4% vs 40.4%",
+      "detail": "Customers who eventually churned abandoned carts 39.4% of the time versus 40.4% for those who stayed.",
+      "action": "Send an automated reminder 1 hour after a cart is abandoned. A small discount on the first abandoned cart converts well.",
+      "type": "warning"
+    },
+    {
+      "title": "Email engagement gap",
+      "value": "16% gap",
+      "detail": "Retained customers open emails 28.9% of the time. Churned ones only open them 24.9% of the time.",
+      "action": "Segment emails by purchase category. Do not send fashion newsletters to customers who only browse electronics.",
+      "type": "warning"
+    },
+    {
+      "title": "High-value customers are stickier",
+      "value": "2.4% churn rate",
+      "detail": "The top 20% by spend have a churn rate of 2.4%, compared to 14.8% for everyone else.",
+      "action": "Protect this group with a loyalty programme \u2014 early access to deals, free returns, or a dedicated support line.",
+      "type": "positive"
+    },
+    {
+      "title": "55+ age group spends the most",
+      "value": "$47 avg order",
+      "detail": "Customers aged 55+ have the highest average order value at $47.21.",
+      "action": "Increase ad spend targeting the 55+ bracket and personalise their homepage.",
+      "type": "positive"
+    },
+    {
+      "title": "South Africa has the lowest churn",
+      "value": "10.1% churn",
+      "detail": "South Africa churns at 10.1% while Ghana is highest at 13.1%.",
+      "action": "Study what is working in South Africa \u2014 shipping, payment options, promotions \u2014 and replicate it in Ghana.",
+      "type": "info"
+    },
+    {
+      "title": "Danger zone: 61-90 days inactive",
+      "value": "4.0% churn risk",
+      "detail": "Customers inactive 61-90 days have a 4.0% churn rate. After 90 days it jumps to 46.0%.",
+      "action": "Trigger a win-back email at day 60 of inactivity. Show the last viewed product and offer free shipping.",
+      "type": "danger"
+    },
+    {
+      "title": "Top churn driver: days since last purchase",
+      "value": "34.6% importance",
+      "detail": "The model found days since last purchase is the biggest signal a customer will churn, driving 34.6% of decisions.",
+      "action": "Monitor days since last purchase per customer in real time. Alert when it crosses the 60-day mark.",
+      "type": "info"
+    }
+  ],
+  "charts": {
+    "churn_by_country": {
+      "Ghana": 0.1315,
+      "Kenya": 0.1254,
+      "Nigeria": 0.1205,
+      "South Africa": 0.1012,
+      "UK": 0.1207,
+      "US": 0.1298
+    },
+    "churn_by_recency": {
+      "0-30d": 0.029,
+      "31-60d": 0.028,
+      "61-90d": 0.0403,
+      "91-180d": 0.4601,
+      "181-365d": 0.4412
+    },
+    "churn_by_age_group": {
+      "18-24": 0.1185,
+      "25-34": 0.1218,
+      "35-44": 0.1247,
+      "45-54": 0.1299,
+      "55+": 0.1307
+    },
+    "avg_spend_by_age": {
+      "18-24": 45.55,
+      "25-34": 45.54,
+      "35-44": 46.37,
+      "45-54": 43.91,
+      "55+": 47.21
+    },
+    "email_open_by_churn": {
+      "Retained": 0.2892,
+      "Churned": 0.2486
+    },
+    "high_value_churn": {
+      "High Value": 0.0243,
+      "Standard": 0.1485
+    }
+  },
+  "top_features": [
+    {
+      "feature": "days_since_last_purchase",
+      "importance": 0.3463
+    },
+    {
+      "feature": "total_orders",
+      "importance": 0.3372
+    },
+    {
+      "feature": "total_spend",
+      "importance": 0.0816
+    },
+    {
+      "feature": "email_open_rate",
+      "importance": 0.0805
+    },
+    {
+      "feature": "session_count",
+      "importance": 0.0684
+    },
+    {
+      "feature": "avg_order_value",
+      "importance": 0.0122
+    },
+    {
+      "feature": "purchase_frequency",
+      "importance": 0.0104
+    },
+    {
+      "feature": "wishlist_conversion",
+      "importance": 0.0093
+    },
+    {
+      "feature": "revenue_per_session",
+      "importance": 0.0079
+    },
+    {
+      "feature": "cart_abandonment_rate",
+      "importance": 0.0064
+    }
+  ],
+  "model": {
+    "auc": 0.9848,
+    "cv_auc_mean": 0.9887,
+    "cv_auc_std": 0.0008,
+    "confusion_matrix": [
+      [
+        2589,
+        40
+      ],
+      [
+        90,
+        281
+      ]
+    ]
+  }
+}
